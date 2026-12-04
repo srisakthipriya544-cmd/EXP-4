@@ -101,13 +101,13 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 ### Full wave bridge rectifier without filter – waveform
 
-<img width="1098" height="700" alt="image" src="https://github.com/user-attachments/assets/c1ff5936-e382-4517-89da-517343a103fb" />
+<img width="1000" height="672" alt="image" src="https://github.com/user-attachments/assets/c1ff5936-e382-4517-89da-517343a103fb" />
 
 
 **Figure 7:** Proteus waveform – full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter – waveform
-<img width="1102" height="672" alt="image" src="https://github.com/user-attachments/assets/5491b625-687e-48c8-914c-8c0e24a92bc0" />
+<img width="1000" height="672" alt="image" src="https://github.com/user-attachments/assets/5491b625-687e-48c8-914c-8c0e24a92bc0" />
 
 
 **Figure 8:** Proteus waveform – full wave bridge rectifier with filter

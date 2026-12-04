@@ -52,17 +52,17 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 ## CIRCUIT DIAGRAMS
 
 ### Half wave rectifier without filter
-<img width="662" height="497" alt="image" src="https://github.com/user-attachments/assets/0b788d73-2a8e-497a-8a69-ce992f5349ef" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/0b788d73-2a8e-497a-8a69-ce992f5349ef" />
 
-<img width="1600" height="848" alt="image" src="https://github.com/user-attachments/assets/99bc88b3-88f1-49b1-bfb1-12d3c64853a3" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/99bc88b3-88f1-49b1-bfb1-12d3c64853a3" />
 
 
 
 ### Half wave rectifier with filter
 
-<img width="593" height="406" alt="image" src="https://github.com/user-attachments/assets/c3e52af5-5d7d-42a5-a461-a65e9d89715d" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/c3e52af5-5d7d-42a5-a461-a65e9d89715d" />
 
-<img width="1600" height="803" alt="image" src="https://github.com/user-attachments/assets/c52d8364-fce6-41be-ba62-581e253486be" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/c52d8364-fce6-41be-ba62-581e253486be" />
 
 **Figure 2:** Half wave rectifier with filter
 
